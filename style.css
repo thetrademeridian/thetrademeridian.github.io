@@ -11,3 +11,5 @@ a{color:#7a5a30}
 nav{text-align:center;padding:14px;background:#ebe3d3;font-size:15px}
 nav a{margin:0 14px;text-decoration:none;color:var(--zeytin)}
 footer{text-align:center;font-size:14px;color:#6b6b5e;padding:24px;border-top:1px solid #d9cfbc}
+.follow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.follow a{display:inline-block;padding:6px 16px;border:1px solid var(--konyak);border-radius:20px;text-decoration:none;color:var(--zeytin)}
