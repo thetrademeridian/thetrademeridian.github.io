@@ -1,0 +1,13 @@
+:root{--zeytin:#30382D;--kagit:#F5EFE3;--konyak:#C4A17D;--murekkep:#222620}
+*{box-sizing:border-box}
+body{margin:0;background:var(--kagit);color:var(--murekkep);font:17px/1.65 Georgia,"Times New Roman",serif}
+header{background:var(--zeytin);color:var(--kagit);padding:48px 24px 40px;text-align:center;border-bottom:3px solid var(--konyak)}
+header img{width:112px;height:112px;border-radius:50%;border:2px solid var(--konyak)}
+header h1{margin:18px 0 4px;font-weight:normal;letter-spacing:.06em;font-size:32px}
+header p{margin:0;color:var(--konyak);font-style:italic}
+main{max-width:720px;margin:0 auto;padding:40px 24px 64px}
+h2{font-weight:normal;color:var(--zeytin);border-bottom:1px solid var(--konyak);padding-bottom:6px;margin-top:36px}
+a{color:#7a5a30}
+nav{text-align:center;padding:14px;background:#ebe3d3;font-size:15px}
+nav a{margin:0 14px;text-decoration:none;color:var(--zeytin)}
+footer{text-align:center;font-size:14px;color:#6b6b5e;padding:24px;border-top:1px solid #d9cfbc}
